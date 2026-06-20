@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Golden Shears Barbershop — Echo Park's premier barbershop since 2012. Classic cuts, hot towel shaves, and fresh fades by master barbers. Walk-ins welcome.">
+  <meta name="keywords" content="barbershop, Echo Park, haircut, fade, shave, Los Angeles, barber">
+  <meta name="author" content="Golden Shears Barbershop">
+  <title>Golden Shears Barbershop | Echo Park's Finest Since 2012</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Walk-ins Badge -->
+  <div class="walkins-badge" aria-label="Walk-ins Welcome">
+    <span class="badge-icon">✂️</span>
+    <span class="badge-text">Walk-ins<br>Welcome</span>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="header">
+    <nav class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">✂️</span>
+        <span class="logo-text">Golden Shears</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#barbers">Barbers</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="tel:+12135550341" class="nav-cta">Book Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-pattern"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="hero-badge reveal">EST. 2012 · ECHO PARK</div>
+        <h1 class="hero-title reveal">
+          <span class="title-line">Golden</span>
+          <span class="title-line accent">Shears</span>
+          <span class="title-sub">Barbershop</span>
+        </h1>
+        <p class="hero-tagline reveal">Where old-world craftsmanship meets modern style. Every cut tells a story.</p>
+        <div class="hero-actions reveal">
+          <a href="tel:+12135550341" class="btn btn-primary">
+            <span>📞</span> Call to Book
+          </a>
+          <a href="#services" class="btn btn-outline">View Services</a>
+        </div>
+        <div class="hero-details reveal">
+          <div class="hero-detail">
+            <span class="detail-icon">📍</span>
+            <span>1623 Sunset Blvd, Echo Park</span>
+          </div>
+          <div class="hero-detail">
+            <span class="detail-icon">🕐</span>
+            <span>Tue–Sat 9AM–7PM</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll-indicator">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image reveal">
+            <div class="about-image-placeholder">
+              <div class="image-frame">
+                <span class="frame-icon">💈</span>
+                <span class="frame-label">Since 2012</span>
+              </div>
+            </div>
+            <div class="about-stats">
+              <div class="stat">
+                <span class="stat-number" data-count="13">0</span>
+                <span class="stat-label">Years Strong</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number" data-count="3">0</span>
+                <span class="stat-label">Master Barbers</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number" data-count="50000">0</span>
+                <span class="stat-label">Cuts & Counting</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-content reveal">
+            <span class="section-tag">Our Story</span>
+            <h2 class="section-title">A Cut Above<br><span class="accent">Since 2012</span></h2>
+            <div class="about-text">
+              <p>Golden Shears was founded by <strong>Carlos "Charlie" Vega</strong>, a third-generation barber who learned the craft at his grandfather's knee in a small shop in East Los Angeles. Charlie's hands carry decades of family tradition — the precise scissor work, the straight-razor finesse, the art of making every man who sits in the chair feel like a king.</p>
+              <p>What started as a one-chair operation on Sunset Blvd has grown into an Echo Park institution. From skaters rolling in off the boulevard to executives ducking in before a meeting, Golden Shears is where the whole neighborhood comes together. The leather chairs, the hot lather, the classic jazz playing softly — it's more than a haircut. It's an experience.</p>
+              <p>We combine old-world craftsmanship with a modern vibe. No appointments needed, no pretension — just damn good cuts and real conversation.</p>
+            </div>
+            <div class="about-features">
+              <div class="feature">
+                <span class="feature-icon">🏆</span>
+                <span>Third-Generation Craft</span>
+              </div>
+              <div class="feature">
+                <span class="feature-icon">🪒</span>
+                <span>Straight Razor Experts</span>
+              </div>
+              <div class="feature">
+                <span class="feature-icon">🎵</span>
+                <span>Classic Vibes Always</span>
+              </div>
+              <div class="feature">
+                <span class="feature-icon">🤝</span>
+                <span>Walk-ins Welcome</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+      <div class="services-bg-pattern"></div>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">What We Offer</span>
+          <h2 class="section-title">Our <span class="accent">Services</span></h2>
+          <p class="section-desc">Every service includes a hot towel finish and styling. Because the details matter.</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card reveal">
+            <div class="service-icon">✂️</div>
+            <h3 class="service-name">Classic Haircut</h3>
+            <p class="service-desc">Traditional scissor cut with consultation, shampoo, and styling. The foundation of great grooming.</p>
+            <div class="service-price">$25</div>
+            <div class="service-duration">45 min</div>
+          </div>
+          <div class="service-card featured reveal">
+            <div class="featured-badge">Most Popular</div>
+            <div class="service-icon">💇</div>
+            <h3 class="service-name">Fade / Taper</h3>
+            <p class="service-desc">Skin fades, mid fades, taper fades — precision blending that transitions seamlessly.</p>
+            <div class="service-price">$30</div>
+            <div class="service-duration">45 min</div>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon">🧔</div>
+            <h3 class="service-name">Beard Trim</h3>
+            <p class="service-desc">Shape, line, and detail your beard to perfection. Includes hot towel and beard oil.</p>
+            <div class="service-price">$15</div>
+            <div class="service-duration">20 min</div>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon">🪒</div>
+            <h3 class="service-name">Hot Towel Shave</h3>
+            <p class="service-desc">The full ritual: hot towels, pre-shave oil, straight razor, cold towel finish, and aftershave balm.</p>
+            <div class="service-price">$35</div>
+            <div class="service-duration">40 min</div>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon">👦</div>
+            <h3 class="service-name">Kid's Cut</h3>
+            <p class="service-desc">Cuts for the little ones (12 and under). Patient barbers, lollipops included.</p>
+            <div class="service-price">$18</div>
+            <div class="service-duration">30 min</div>
+          </div>
+          <div class="service-card featured reveal">
+            <div class="featured-badge">Best Value</div>
+            <div class="service-icon">💈</div>
+            <h3 class="service-name">Hair & Beard Combo</h3>
+            <p class="service-desc">Full haircut plus complete beard shaping and grooming. The total package.</p>
+            <div class="service-price">$40</div>
+            <div class="service-duration">60 min</div>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon">📐</div>
+            <h3 class="service-name">Line-Up</h3>
+            <p class="service-desc">Clean up your hairline, edges, and shape. Perfect between full cuts.</p>
+            <div class="service-price">$15</div>
+            <div class="service-duration">15 min</div>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon">🎨</div>
+            <h3 class="service-name">Hair Design</h3>
+            <p class="service-desc">Custom designs, patterns, and artwork shaved into your cut. Express yourself.</p>
+            <div class="service-price">$35+</div>
+            <div class="service-duration">60+ min</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Barbers Section -->
+    <section class="barbers" id="barbers">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Meet The Team</span>
+          <h2 class="section-title">Our <span class="accent">Barbers</span></h2>
+          <p class="section-desc">Three master barbers, decades of combined experience, one commitment to excellence.</p>
+        </div>
+        <div class="barbers-grid">
+          <div class="barber-card reveal">
+            <div class="barber-image">
+              <div class="barber-placeholder" style="background: linear-gradient(135deg, #2C1810 0%, #C9A84C 100%);">
+                <span class="barber-initial">CV</span>
+              </div>
+              <div class="barber-role-badge">Owner</div>
+            </div>
+            <div class="barber-info">
+              <h3 class="barber-name">Carlos "Charlie" Vega</h3>
+              <span class="barber-title">Owner & Master Barber</span>
+              <p class="barber-bio">Third-generation barber with 20+ years behind the chair. Charlie's straight razor work is legendary, and his classic cuts have earned him a loyal following across LA. He built Golden Shears from a single chair and a dream.</p>
+              <div class="barber-specialties">
+                <span class="specialty">Classic Cuts</span>
+                <span class="specialty">Straight Razor</span>
+                <span class="specialty">Hot Towel Shave</span>
+              </div>
+            </div>
+          </div>
+          <div class="barber-card reveal">
+            <div class="barber-image">
+              <div class="barber-placeholder" style="background: linear-gradient(135deg, #0A0A0A 0%, #8B8178 100%);">
+                <span class="barber-initial">DS</span>
+              </div>
+            </div>
+            <div class="barber-info">
+              <h3 class="barber-name">Diego Santos</h3>
+              <span class="barber-title">Senior Barber</span>
+              <p class="barber-bio">Diego brings 12 years of precision and artistry to every fade. Known for his meticulous blending and creative designs, he's the go-to barber for anyone wanting something bold and clean.</p>
+              <div class="barber-specialties">
+                <span class="specialty">Fades</span>
+                <span class="specialty">Hair Design</span>
+                <span class="specialty">Line-Ups</span>
+              </div>
+            </div>
+          </div>
+          <div class="barber-card reveal">
+            <div class="barber-image">
+              <div class="barber-placeholder" style="background: linear-gradient(135deg, #C9A84C 0%, #2C1810 100%);">
+                <span class="barber-initial">MJ</span>
+              </div>
+            </div>
+            <div class="barber-info">
+              <h3 class="barber-name">Marcus Johnson</h3>
+              <span class="barber-title">Barber & Stylist</span>
+              <p class="barber-bio">Marcus joined the team in 2018 and quickly became a neighborhood favorite. His versatility — from classic pompadours to modern textured crops — means he's comfortable with any style you throw at him.</p>
+              <div class="barber-specialties">
+                <span class="specialty">Modern Styles</span>
+                <span class="specialty">Beard Grooming</span>
+                <span class="specialty">Kid's Cuts</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Our Work</span>
+          <h2 class="section-title">The <span class="accent">Gallery</span></h2>
+          <p class="section-desc">A glimpse inside Golden Shears and the cuts that keep them coming back.</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item gallery-wide reveal">
+            <div class="gallery-placeholder" style="background: linear-gradient(135deg, #2C1810 0%, #0A0A0A 50%, #C9A84C 100%);">
+              <div class="gallery-overlay">
+                <span class="gallery-label">The Shop</span>
+                <span class="gallery-sublabel">Leather, chrome & warm wood</span>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item reveal">
+            <div class="gallery-placeholder" style="background: linear-gradient(225deg, #C9A84C 0%, #8B8178 100%);">
+              <div class="gallery-overlay">
+                <span class="gallery-label">Clean Fade</span>
+                <span class="gallery-sublabel">By Diego</span>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item reveal">
+            <div class="gallery-placeholder" style="background: linear-gradient(135deg, #0A0A0A 0%, #2C1810 100%);">
+              <div class="gallery-overlay">
+                <span class="gallery-label">Hot Towel Shave</span>
+                <span class="gallery-sublabel">The full ritual</span>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item reveal">
+            <div class="gallery-placeholder" style="background: linear-gradient(45deg, #8B8178 0%, #C9A84C 50%, #F5F0E1 100%);">
+              <div class="gallery-overlay">
+                <span class="gallery-label">Classic Pompadour</span>
+                <span class="gallery-sublabel">By Charlie</span>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item gallery-wide reveal">
+            <div class="gallery-placeholder" style="background: linear-gradient(180deg, #2C1810 0%, #C9A84C 50%, #F5F0E1 100%);">
+              <div class="gallery-overlay">
+                <span class="gallery-label">Vintage Interior</span>
+                <span class="gallery-sublabel">Three chairs, infinite stories</span>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item reveal">
+            <div class="gallery-placeholder" style="background: linear-gradient(315deg, #0A0A0A 0%, #C9A84C 100%);">
+              <div class="gallery-overlay">
+                <span class="gallery-label">Hair Design</span>
+                <span class="gallery-sublabel">Custom artwork</span>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item reveal">
+            <div class="gallery-placeholder" style="background: linear-gradient(135deg, #F5F0E1 0%, #C9A84C 50%, #2C1810 100%);">
+              <div class="gallery-overlay">
+                <span class="gallery-label">Beard Sculpting</span>
+                <span class="gallery-sublabel">By Marcus</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+      <div class="testimonials-bg-pattern"></div>
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">What They Say</span>
+          <h2 class="section-title">Client <span class="accent">Reviews</span></h2>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card reveal">
+            <div class="testimonial-stars">★★★★★</div>
+            <blockquote class="testimonial-text">"Been coming to Golden Shears for six years now. Charlie's the only one I trust with a straight razor. The hot towel shave is an experience — you walk out feeling like a new man. This place is the real deal."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #C9A84C, #2C1810);">R</div>
+              <div class="author-info">
+                <span class="author-name">Roberto M.</span>
+                <span class="author-detail">Regular since 2019</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal">
+            <div class="testimonial-stars">★★★★★</div>
+            <blockquote class="testimonial-text">"Diego gave me the cleanest fade I've ever had. Period. The vibe in here is incredible — good music, great conversation, cold beers on Saturday. It's not just a haircut, it's a whole ritual. Already booked my next one."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #0A0A0A, #C9A84C);">J</div>
+              <div class="author-info">
+                <span class="author-name">Jason T.</span>
+                <span class="author-detail">Echo Park local</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal">
+            <div class="testimonial-stars">★★★★★</div>
+            <blockquote class="testimonial-text">"I brought my 8-year-old son here for his first real barbershop cut and Marcus was so patient and cool with him. My kid loved it — he said he felt like a grown-up. Now he asks to go every month. The family vibes here are genuine."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #8B8178, #C9A84C);">A</div>
+              <div class="author-info">
+                <span class="author-name">Angela R.</span>
+                <span class="author-detail">Silver Lake resident</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal">
+            <div class="testimonial-stars">★★★★★</div>
+            <blockquote class="testimonial-text">"Just moved to Echo Park and was looking for a new barber. Golden Shears was recommended by literally everyone on the block. Now I understand why — clean shop, skilled barbers, fair prices. Charlie gave me the best classic cut I've had in years."</blockquote>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #2C1810, #F5F0E1);">D</div>
+              <div class="author-info">
+                <span class="author-name">David K.</span>
+                <span class="author-detail">New to the neighborhood</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Visit Us</span>
+          <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+          <p class="section-desc">Walk-ins are always welcome, but call ahead if you want to guarantee your spot.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <div class="contact-item">
+                <span class="contact-icon">📍</span>
+                <div>
+                  <strong>Address</strong>
+                  <p>1623 Sunset Blvd<br>Los Angeles, CA 90026<br>Echo Park neighborhood</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">📞</span>
+                <div>
+                  <strong>Phone</strong>
+                  <p><a href="tel:+12135550341">(213) 555-0341</a></p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">✉️</span>
+                <div>
+                  <strong>Email</strong>
+                  <p><a href="mailto:info@goldenshears.com">info@goldenshears.com</a></p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">🕐</span>
+                <div>
+                  <strong>Hours</strong>
+                  <div class="hours-grid">
+                    <span class="day">Monday</span><span class="hours closed">Closed</span>
+                    <span class="day">Tuesday</span><span class="hours">9:00 AM – 7:00 PM</span>
+                    <span class="day">Wednesday</span><span class="hours">9:00 AM – 7:00 PM</span>
+                    <span class="day">Thursday</span><span class="hours">9:00 AM – 7:00 PM</span>
+                    <span class="day">Friday</span><span class="hours">9:00 AM – 7:00 PM</span>
+                    <span class="day">Saturday</span><span class="hours">9:00 AM – 7:00 PM</span>
+                    <span class="day">Sunday</span><span class="hours">10:00 AM – 4:00 PM</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form-wrapper reveal">
+            <form class="contact-form" id="contactForm" novalidate>
+              <h3 class="form-title">Send Us a Message</h3>
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone</label>
+                  <input type="tel" id="phone" name="phone" placeholder="(213) 555-0000">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="service">Service Interested In</label>
+                <select id="service" name="service">
+                  <option value="">Select a service</option>
+                  <option value="classic">Classic Haircut ($25)</option>
+                  <option value="fade">Fade / Taper ($30)</option>
+                  <option value="beard">Beard Trim ($15)</option>
+                  <option value="shave">Hot Towel Shave ($35)</option>
+                  <option value="kids">Kid's Cut ($18)</option>
+                  <option value="combo">Hair & Beard Combo ($40)</option>
+                  <option value="lineup">Line-Up ($15)</option>
+                  <option value="design">Hair Design ($35+)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Any special requests or questions?"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">
+                <span>Send Message</span>
+                <span class="btn-arrow">→</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="footer-logo">✂️ Golden Shears</span>
+          <p class="footer-tagline">Echo Park's finest barbershop since 2012. Where old-world craftsmanship meets modern style.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Instagram">📸</a>
+            <a href="#" class="social-link" aria-label="Facebook">👤</a>
+            <a href="#" class="social-link" aria-label="Yelp">⭐</a>
+            <a href="#" class="social-link" aria-label="TikTok">🎵</a>
+          </div>
+        </div>
+        <div class="footer-nav">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#services">Services & Prices</a></li>
+            <li><a href="#barbers">Meet the Barbers</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Visit Us</h4>
+          <p>1623 Sunset Blvd<br>Los Angeles, CA 90026</p>
+          <p><a href="tel:+12135550341">(213) 555-0341</a></p>
+          <p>Tue–Sat: 9AM–7PM<br>Sun: 10AM–4PM<br>Mon: Closed</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Golden Shears Barbershop. All rights reserved.</p>
+        <p class="footer-credit">Crafted with ✂️ in Echo Park, Los Angeles</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating CTA -->
+  <a href="tel:+12135550341" class="floating-cta" aria-label="Call Golden Shears">
+    <span class="cta-icon">📞</span>
+    <span class="cta-text">Call Now</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
